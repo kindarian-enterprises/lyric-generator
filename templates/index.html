@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lyric Generator</title>
+    <link rel="stylesheet" href="static/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;700&family=Jost:wght@400;700;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="top-container">
+        <h1>Lyric Generator</h1>
+    </div>
+    <main>
+
+        <div class="selection-div">
+
+            <label for="styles">Choose Style:</label>
+
+            <select name="styles" id="styles">
+                <option selected disabled>- Select -</option>
+                <option value="option-1">Option 1</option>
+                <option value="option-2">Option 2</option>
+                <option value="option-3">Option 3</option>
+                <option value="option-4">Option 4</option>
+                <option value="option-5">Option 5</option>
+            </select>
+
+            <div class="input-div">
+                <div class="lines-div">
+                    <label for="number-of-lines">Number of Lines:</label>
+                    <input type="text" id="number-of-lines" name="lines">
+                </div>
+
+                <div class="syllables-div">
+                    <label for="syllables">Syllables per Line:</label>
+                    <input type="text" id="syllables" name="syllables">
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="button-div">
+            <a href="{{ url_for('generated') }}"><button>GENERATE</button></a>
+        </div>
+
+    </main>
+
+    <footer></footer>
+
+</body>
+
+</html>
