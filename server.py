@@ -1,18 +1,6 @@
-from flask import Flask, render_template
+from application import create_app
 
-
-app = Flask(__name__)
-
-
-@app.route('/')
-def home():
-    return render_template("index.html")
-
-
-@app.route('/generated')
-def generated():
-    return render_template("generated.html")
-
+app = create_app()
 
 if __name__ == "__main__":
     app.run(debug=True)

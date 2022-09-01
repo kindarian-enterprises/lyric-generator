@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lyric Generator</title>
-    <link rel="stylesheet" href="static/styles.css">
+    <link rel="stylesheet" href="{{url_for('home_bp.static',filename='styles.css')}}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -48,7 +48,7 @@
         </div>
 
         <div class="button-div">
-            <a href="{{ url_for('generated') }}"><button>GENERATE</button></a>
+            <a href="{{ url_for('home_bp.generated') }}"><button>GENERATE</button></a>
         </div>
 
     </main>
